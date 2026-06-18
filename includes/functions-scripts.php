@@ -16,8 +16,8 @@ namespace azurecurve\AddTwitterCards;
  * @since 2.0.0
  */
 function register_admin_scripts() {
-	wp_register_script( PLUGIN_HYPHEN . '-admin-jquery', esc_url_raw( plugins_url( '../assets/jquery/admin.js', __FILE__ ) ), array(), '1.0.0', true );
-	wp_register_script( 'azrcrv-admin-standard-jquery', esc_url_raw( plugins_url( '../assets/jquery/admin-standard.js', __FILE__ ) ), array(), '22.3.2', true );
+	wp_register_script( PLUGIN_HYPHEN . '-admin-js', esc_url_raw( plugins_url( '../assets/js/admin.js', __FILE__ ) ), array(), '1.0.0', true );
+	wp_register_script( 'azrcrv-admin-standard-js', esc_url_raw( plugins_url( '../assets/js/admin-standard.js', __FILE__ ) ), array(), '26.6.8', true );
 }
 
 /**
@@ -30,8 +30,8 @@ function enqueue_admin_scripts() {
 
 	// phpcs:ignore WordPress.Security.NonceVerification.Recommended
 	if ( isset( $_GET['page'] ) && ( $_GET['page'] == PLUGIN_HYPHEN || $_GET['page'] == 'azrcrv-plugin-menu' ) || $pagenow == 'profile.php' || $pagenow == 'edit-user.php' ) {
-		wp_enqueue_script( PLUGIN_HYPHEN . '-admin-jquery' );
-		wp_enqueue_script( 'azrcrv-admin-standard-jquery' );
+		wp_enqueue_script( PLUGIN_HYPHEN . '-admin-js' );
+		wp_enqueue_script( 'azrcrv-admin-standard-js' );
 	}
 }
 

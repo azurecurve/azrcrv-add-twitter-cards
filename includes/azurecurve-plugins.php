@@ -3,6 +3,13 @@
  *  Menu plugins
  */
 
+/**
+ * Prevent direct access.
+ */
+if ( ! defined( 'ABSPATH' ) ) {
+	die();
+}
+
 $azurecurve_plugins = array(
 	'Add Open Graph Tags'        => array(
 		'plugin_link' => 'azrcrv-add-open-graph-tags/azrcrv-add-open-graph-tags.php',
@@ -46,12 +53,12 @@ $azurecurve_plugins = array(
 		'retired'     => 0,
 		'updated'     => '2020-04-04',
 	),
-	'Check Plugin Status'        => array(
-		'plugin_link' => 'azrcrv-check-plugin-status/azrcrv-check-plugin-status.php',
-		'admin_URL'   => 'admin.php?page=azrcrv-check-plugin-status',
-		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/check-plugin-status/',
-		'retired'     => 1,
-		'updated'     => '2024-02-02',
+	'Chroma'                       => array(
+		'plugin_link' => 'azrcrv-chroma/azrcrv-chroma.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-chroma',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/chroma/',
+		'retired'     => 0,
+		'updated'     => '2020-04-04',
 	),
 	'Code'                       => array(
 		'plugin_link' => 'azrcrv-code/azrcrv-code.php',
@@ -95,13 +102,6 @@ $azurecurve_plugins = array(
 		'retired'     => 0,
 		'updated'     => '2021-06-12',
 	),
-	'Disabe FLoC'                => array(
-		'plugin_link' => 'azrcrv-disable-floc/azrcrv-disable-floc.php',
-		'admin_URL'   => 'https://development.azurecurve.co.uk/classicpress-plugins/disable-floc/',
-		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/disable-floc/',
-		'retired'     => 1,
-		'updated'     => '2021-06-13',
-	),
 	'Estimated Read Time'        => array(
 		'plugin_link' => 'codepotent-estimated-read-time/codepotent-estimated-read-time.php',
 		'admin_URL'   => 'admin.php?page=azrcrv-ert',
@@ -137,20 +137,6 @@ $azurecurve_plugins = array(
 		'retired'     => 0,
 		'updated'     => '2020-04-04',
 	),
-	'From Twitter'               => array(
-		'plugin_link' => 'azrcrv-from-twitter/azrcrv-from-twitter.php',
-		'admin_URL'   => 'admin.php?page=azrcrv-ft',
-		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/from-twitter/',
-		'retired'     => 1,
-		'updated'     => '2024-01-20',
-	),
-	'Gallery From Folder'        => array(
-		'plugin_link' => 'azrcrv-gallery-from-folder/azrcrv-gallery-from-folder.php',
-		'admin_URL'   => 'admin.php?page=azrcrv-gff',
-		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/gallery-from-folder/',
-		'retired'     => 0,
-		'updated'     => '2020-10-26',
-	),
 	'Get GitHub File'            => array(
 		'plugin_link' => 'azrcrv-get-github-file/azrcrv-get-github-file.php',
 		'admin_URL'   => 'admin.php?page=azrcrv-gghf',
@@ -158,10 +144,10 @@ $azurecurve_plugins = array(
 		'retired'     => 0,
 		'updated'     => '2020-11-20',
 	),
-	'Icons'                      => array(
-		'plugin_link' => 'azrcrv-icons/azrcrv-icons.php',
-		'admin_URL'   => 'admin.php?page=azrcrv-i',
-		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/icons/',
+	'Image Optimiser'                     => array(
+		'plugin_link' => 'azrcrv-image-optimiser/azrcrv-image-optimiser.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-io',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/image-optimiser/',
 		'retired'     => 0,
 		'updated'     => '2020-04-04',
 	),
@@ -179,6 +165,14 @@ $azurecurve_plugins = array(
 		'retired'     => 0,
 		'updated'     => '2020-04-04',
 	),
+	'Load Admin CSS'             => array(
+		'plugin_link' => 'azrcrv-load-admin-css/azrcrv-load-admin-css.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-lacss',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/load-admin-css/',
+		'text'        => 'Load Admin CSS',
+		'retired'     => 0,
+		'updated'     => '2026-06-08',
+	),
 	'Loop Injection'             => array(
 		'plugin_link' => 'azrcrv-loop-injection/azrcrv-loop-injection.php',
 		'admin_URL'   => 'admin.php?page=azrcrv-li',
@@ -186,6 +180,13 @@ $azurecurve_plugins = array(
 		'text'        => 'Loop Injection',
 		'retired'     => 0,
 		'updated'     => '2020-04-04',
+	),
+	'Lorem Ipsum Generator'  => array(
+		'plugin_link' => 'azrcrv-snippets/azrcrv-snippets.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-lig',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/lorem-ipsum-generator/',
+		'retired'     => 0,
+		'updated'     => '2026-04-19',
 	),
 	'Maintenance Mode'           => array(
 		'plugin_link' => 'azrcrv-maintenance-mode/azrcrv-maintenance-mode.php',
@@ -198,22 +199,6 @@ $azurecurve_plugins = array(
 		'plugin_link' => 'azrcrv-markdown/azrcrv-markdown.php',
 		'admin_URL'   => 'admin.php?page=azrcrv-m',
 		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/markdown/',
-		'retired'     => 0,
-		'updated'     => '2020-04-04',
-	),
-	'Mobile Detection'           => array(
-		'plugin_link' => 'azrcrv-mobile-detection/azrcrv-mobile-detection.php',
-		'admin_URL'   => 'admin.php?page=azrcrv-md',
-		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/mobile-detection/',
-		'text'        => 'Mobile Detection',
-		'retired'     => 0,
-		'updated'     => '2020-04-04',
-	),
-	'Multisite Favicon'          => array(
-		'plugin_link' => 'azrcrv-multisite-favicon/azrcrv-multisite-favicon.php',
-		'admin_URL'   => 'admin.php?page=azrcrv-msf',
-		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/multisite-favicon/',
-		'text'        => 'Multisite Favicon',
 		'retired'     => 0,
 		'updated'     => '2020-04-04',
 	),
@@ -242,8 +227,8 @@ $azurecurve_plugins = array(
 		'plugin_link' => 'azrcrv-read-github-file/azrcrv-read-github-file.php',
 		'admin_URL'   => 'admin.php?page=azrcrv-rghf',
 		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/read-github-file/',
-		'retired'     => 1,
-		'updated'     => '2020-10-30',
+		'retired'     => 0,
+		'updated'     => '2026-06-08',
 	),
 	'Redirect'                   => array(
 		'plugin_link' => 'azrcrv-redirect/azrcrv-redirect.php',
@@ -294,13 +279,6 @@ $azurecurve_plugins = array(
 		'retired'     => 0,
 		'updated'     => '2020-04-04',
 	),
-	'Sidebar Login'              => array(
-		'plugin_link' => 'azrcrv-sidebar-login/azrcrv-sidebar-login.php',
-		'admin_URL'   => 'admin.php?page=azrcrv-sl',
-		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/sidebar-login/',
-		'retired'     => 0,
-		'updated'     => '2020-04-04',
-	),
 	'SMTP'                       => array(
 		'plugin_link' => 'azrcrv-smtp/azrcrv-smtp.php',
 		'admin_URL'   => 'admin.php?page=azrcrv-smtp',
@@ -314,6 +292,20 @@ $azurecurve_plugins = array(
 		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/snippets/',
 		'retired'     => 0,
 		'updated'     => '2020-10-28',
+	),
+	'String Inspector'  => array(
+		'plugin_link' => 'azrcrv-snippets/azrcrv-snippets.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-stri',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/string-inspector/',
+		'retired'     => 0,
+		'updated'     => '2026-04-19',
+	),
+	'Strong Password Generator'  => array(
+		'plugin_link' => 'azrcrv-snippets/azrcrv-snippets.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-spg',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/strong-password-generator/',
+		'retired'     => 0,
+		'updated'     => '2026-04-19',
 	),
 	'Tag Cloud'                  => array(
 		'plugin_link' => 'azrcrv-tag-cloud/azrcrv-tag-cloud.php',
@@ -342,20 +334,6 @@ $azurecurve_plugins = array(
 		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/theme-switcher/',
 		'retired'     => 0,
 		'updated'     => '2020-04-04',
-	),
-	'Timelines'                  => array(
-		'plugin_link' => 'azrcrv-timelines/azrcrv-timelines.php',
-		'admin_URL'   => 'admin.php?page=azrcrv-t',
-		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/timelines/',
-		'retired'     => 0,
-		'updated'     => '2020-04-04',
-	),
-	'To Twitter'                 => array(
-		'plugin_link' => 'azrcrv-to-twitter/azrcrv-to-twitter.php',
-		'admin_URL'   => 'admin.php?page=azrcrv-tt',
-		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/to-twitter/',
-		'retired'     => 1,
-		'updated'     => '2024-01-20',
 	),
 	'Toggle Show/Hide'           => array(
 		'plugin_link' => 'azrcrv-toggle-showhide/azrcrv-toggle-showhide.php',
@@ -391,5 +369,78 @@ $azurecurve_plugins = array(
 		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/widget-announcements/',
 		'retired'     => 0,
 		'updated'     => '2020-11-13',
+	),
+	/* RETIRED PLUGINS */
+	'Check Plugin Status'        => array(
+		'plugin_link' => 'azrcrv-check-plugin-status/azrcrv-check-plugin-status.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-check-plugin-status',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/check-plugin-status/',
+		'retired'     => 1,
+		'updated'     => '2024-02-02',
+	),
+	'Disabe FLoC'                => array(
+		'plugin_link' => 'azrcrv-disable-floc/azrcrv-disable-floc.php',
+		'admin_URL'   => 'https://development.azurecurve.co.uk/classicpress-plugins/disable-floc/',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/disable-floc/',
+		'retired'     => 1,
+		'updated'     => '2021-06-13',
+	),
+	'From Twitter'               => array(
+		'plugin_link' => 'azrcrv-from-twitter/azrcrv-from-twitter.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-ft',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/from-twitter/',
+		'retired'     => 1,
+		'updated'     => '2024-01-20',
+	),
+	'Gallery From Folder'        => array(
+		'plugin_link' => 'azrcrv-gallery-from-folder/azrcrv-gallery-from-folder.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-gff',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/gallery-from-folder/',
+		'retired'     => 1,
+		'updated'     => '2026-06-08',
+	),
+	'Icons'                      => array(
+		'plugin_link' => 'azrcrv-icons/azrcrv-icons.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-i',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/icons/',
+		'retired'     => 1,
+		'updated'     => '2026-06-08',
+	),
+	'Mobile Detection'           => array(
+		'plugin_link' => 'azrcrv-mobile-detection/azrcrv-mobile-detection.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-md',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/mobile-detection/',
+		'text'        => 'Mobile Detection',
+		'retired'     => 1,
+		'updated'     => '2026-06-08',
+	),
+	'Multisite Favicon'          => array(
+		'plugin_link' => 'azrcrv-multisite-favicon/azrcrv-multisite-favicon.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-msf',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/multisite-favicon/',
+		'text'        => 'Multisite Favicon',
+		'retired'     => 1,
+		'updated'     => '2026-06-08',
+	),
+	'Sidebar Login'              => array(
+		'plugin_link' => 'azrcrv-sidebar-login/azrcrv-sidebar-login.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-sl',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/sidebar-login/',
+		'retired'     => 1,
+		'updated'     => '2026-06-08',
+	),
+	'Timelines'                  => array(
+		'plugin_link' => 'azrcrv-timelines/azrcrv-timelines.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-t',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/timelines/',
+		'retired'     => 1,
+		'updated'     => '2026-06-08',
+	),
+	'To Twitter'                 => array(
+		'plugin_link' => 'azrcrv-to-twitter/azrcrv-to-twitter.php',
+		'admin_URL'   => 'admin.php?page=azrcrv-tt',
+		'dev_URL'     => 'https://development.azurecurve.co.uk/classicpress-plugins/to-twitter/',
+		'retired'     => 1,
+		'updated'     => '2024-01-20',
 	),
 );

@@ -9,6 +9,13 @@
 namespace azurecurve\AddTwitterCards;
 
 /**
+ * Prevent direct access.
+ */
+if ( ! defined( 'ABSPATH' ) ) {
+	die();
+}
+
+/**
  * Settings tab.
  */
 

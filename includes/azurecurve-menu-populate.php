@@ -3,11 +3,17 @@
  *  Menu Version 3.0
  */
 
-
 /**
  * Declare the Namespace.
  */
 namespace azurecurve\AddTwitterCards;
+
+/**
+ * Prevent direct access.
+ */
+if ( ! defined( 'ABSPATH' ) ) {
+	die();
+}
 
 /**
  *  Add action.

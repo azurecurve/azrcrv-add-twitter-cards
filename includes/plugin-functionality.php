@@ -11,6 +11,13 @@
 namespace azurecurve\AddTwitterCards;
 
 /**
+ * Prevent direct access.
+ */
+if ( ! defined( 'ABSPATH' ) ) {
+	die();
+}
+
+/**
  * Check if function active (included due to standard function failing due to order of load).
  *
  * @since 1.0.0

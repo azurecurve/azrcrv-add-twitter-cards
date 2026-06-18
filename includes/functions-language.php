@@ -11,6 +11,13 @@
 namespace azurecurve\AddTwitterCards;
 
 /**
+ * Prevent direct access.
+ */
+if ( ! defined( 'ABSPATH' ) ) {
+	die();
+}
+
+/**
  * Load language files.
  *
  * @since 1.0.0
