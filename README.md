@@ -35,6 +35,10 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
+### [Version 2.0.8](https://github.com/azurecurve/azrcrv-add-twitter-cards/releases/tag/v2.0.8)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.0.7](https://github.com/azurecurve/azrcrv-add-twitter-cards/releases/tag/v2.0.7)
 
 * Remove last traces of jQuery to avoid deprecation notices.
